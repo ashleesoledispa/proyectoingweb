@@ -1,0 +1,183 @@
+$primary: #0b2c5f;
+$white: #ffffff;
+$gray: #f2f2f2;
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+// navbar
+.header {
+    background: $primary;
+    color: $white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+
+    &__nav a {
+        color: $white;
+        margin-left: 15px;
+        text-decoration: none;
+    }
+}
+
+// hero
+.hero {
+    background: $primary;
+    color: $white;
+    padding: 60px 20px;
+
+    &__content {
+        max-width: 900px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+// layout
+.main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 20px;
+}
+
+// content
+.content img {
+    width: 100%;
+    margin: 20px 0;
+}
+
+// author
+.author {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+
+    img {
+        width: 80px;
+        height: 80px;
+    }
+
+    &__text {
+        background: $primary;
+        color: $white;
+        padding: 10px;
+    }
+}
+
+// quote
+.quote {
+    background: $primary;
+    color: $white;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+// sidebar
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &__card {
+        background: $gray;
+        padding: 15px;
+    }
+}
+
+// gallery
+.gallery {
+    background: $primary;
+    color: $white;
+    padding: 20px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+
+        img {
+            width: 100%;
+        }
+    }
+}
+
+// recent news
+.recent {
+    padding: 40px 20px;
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20x;
+    }
+    .news-card {
+    flex: 1 1 300px;
+}
+
+}
+
+
+// newsletter
+.newsletter {
+    background: url("https://picsum.photos/1200/400") center/cover;
+    padding: 60px 20px;
+    position: relative;
+
+    &__content {
+        background: rgba(11,44,95,0.8);
+        color: $white;
+        padding: 20px;
+        max-width: 400px;
+    }
+}
+
+// footer
+.footer {
+    background: $primary;
+    color: $white;
+    padding: 40px 20px;
+
+    &__top {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    &__links {
+        display: flex;
+        gap: 40px;
+    }
+
+    &__bottom {
+        margin-top: 20px;
+        text-align: center;
+    }
+}
+
+// responsive
+@media (max-width: 768px) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+
+    .recent__grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20x;
+    }
+
+    .gallery__grid {
+        grid-template-columns: 1fr;
+    }
+}
